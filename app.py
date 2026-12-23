@@ -3,21 +3,32 @@ import json
 import base64
 import requests
 import google.generativeai as genai
+from dotenv import load_dotenv
 from flask import Flask, request, render_template, jsonify, Response
 from pymongo import MongoClient
 import concurrent.futures
 import threading
 import queue
 
-# Configure Gemini API keys
-API_KEYS = [
+load_dotenv()
 
-    "AIzaSyAFC3ZLRndhFVuj5KUtDV1INDDlrSby6H8",
-    "AIzaSyAygKoZWZZ1-_Pv7lKpymuK_1HTS7ezL3o",
-    "AIzaSyCiwJJN4RIcvz9KGgKrvGa1BtMidaeltS8",
-    "AIzaSyDVjfxEgUIrVmHz5lHhhwHNkAuR-8qrHrw"
 
-]
+def require_env(name):
+    """Return a required setting, or stop with a clear message if it is missing"""
+    value = os.getenv(name, "").strip()
+    if not value:
+        raise RuntimeError(f"{name} is not set. Copy .env.example to .env and fill it in.")
+    return value
+
+
+# Gemini API keys (comma-separated; requests rotate through them)
+API_KEYS = [key.strip() for key in require_env("GEMINI_API_KEYS").split(",") if key.strip()]
+GEMINI_MODEL = os.getenv("GEMINI_MODEL") or "gemini-3.8-flash"
+
+IMGFLIP_USERNAME = require_env("IMGFLIP_USERNAME")
+IMGFLIP_PASSWORD = require_env("IMGFLIP_PASSWORD")
+
+
 def download_image(img_url):
     """Download image and return base64 encoded content"""
     try:
@@ -50,7 +61,7 @@ class APIKeyManager:
 api_key_manager = APIKeyManager(API_KEYS)
 
 # MongoDB Connection
-MONGO_URI = "mongodb+srv://123gamein:123gamein@memer.tcml6.mongodb.net/?retryWrites=true&w=majority&appName=Memer"
+MONGO_URI = require_env("MONGO_URI")
 client = MongoClient(MONGO_URI)
 db = client["SentimentDB"]
 collection = db["SentimentCollection"]
@@ -66,7 +77,7 @@ def aigenrator(user_input):
     api_key = None
     try:
         api_key = configure_gemini_api()
-        model = genai.GenerativeModel("gemini-1.5-pro")
+        model = genai.GenerativeModel(GEMINI_MODEL)
         response = model.generate_content(f"""classify the below text into Joyful,Sad,Angry,Fearful,Surprised,Disgusted,Confident,Nostalgic,Sarcastic,Excited,Bored,Anxious,Content,Motivated,Romantic,Frustrated,Jealous,Grateful,Curious,Embarrassed 
         if there are multiple also add it , just only respond with the classified keywords and nothing else or else the app will crash 
 
@@ -87,7 +98,7 @@ def generate_meme_texts(template, user_input):
 
         # Obtain API key
         api_key = configure_gemini_api()
-        model = genai.GenerativeModel(model_name="gemini-1.5-pro")
+        model = genai.GenerativeModel(model_name=GEMINI_MODEL)
 
         # Construct the prompt
         prompt = f"""
@@ -125,8 +136,8 @@ def generate_meme(template_id, texts):
 
     params = {
         "template_id": template_id,
-        "username": "alphamemer456",
-        "password": "alphamemer",
+        "username": IMGFLIP_USERNAME,
+        "password": IMGFLIP_PASSWORD,
     }
     params.update(texts)
     response = requests.post(url, data=params)
