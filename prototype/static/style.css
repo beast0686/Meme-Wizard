@@ -91,6 +91,8 @@ button, textarea, input { font: inherit; color: inherit; border-radius: 0; }
 .landing h1 { margin: var(--space-3) 0 var(--space-4); font-size: var(--text-xl); font-weight: 700; }
 .hero { display: grid; gap: var(--space-4); }
 .hero-picture { display: grid; place-items: center; aspect-ratio: 3 / 2; border-top: var(--border-panel); background: var(--color-shade); overflow: hidden; }
+/* Their own words: no picture yet, so only a short strip of the frame is left */
+.hero-picture:empty { aspect-ratio: auto; height: var(--space-5); }
 .hero-picture img { width: 100%; height: 100%; min-height: 0; object-fit: contain; }
 .landing .caption { pointer-events: none; }
 .landing [data-state='editing'] .caption { visibility: hidden; position: absolute; }
