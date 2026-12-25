@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Meme Wizard</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="/static/fonts/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- PROTOTYPE ONLY: the next two lines do not ship -->
+  <link rel="stylesheet" href="/static/prototype/proto.css">
+  <script src="/static/prototype/proto.js"></script>
+  <script type="module" src="/static/landing.js"></script>
+</head>
+<body class="landing">
+  <header class="site-head">
+    <a class="wordmark" href="/" aria-current="page">Meme Wizard</a>
+    <a href="/index.html">Start from scratch</a>
+  </header>
+  <main>
+    <h1>Say what's going on. Get memes about it.</h1>
+    <div class="hero">
+      <form class="composer panel" action="/index.html" method="get" data-state="editing">
+        <div class="composer-text">
+          <textarea name="prompt" rows="1" maxlength="300" required placeholder="What's going on?" aria-label="What's going on?" aria-describedby="note" enterkeyhint="go" autocomplete="off">My code works and I don't know why.</textarea>
+          <div class="caption" aria-hidden="true"></div>
+        </div>
+        <div class="composer-actions">
+          <p class="composer-note" id="note" role="status"></p>
+          <button class="button button-main">Make memes</button>
+        </div>
+        <div class="hero-picture"><img src="/static/examples/hero/Disaster-Girl.jpg" width="500" height="375" alt="A young girl smiles at the camera while a house burns behind her."></div>
+      </form>
+      <div>
+        <p class="situations-head" id="situations">Or start with one of these</p>
+        <div class="situations" role="group" aria-labelledby="situations">
+        <a class="situation" href="/index.html?prompt=My%20code%20works%20and%20I%20don%27t%20know%20why.">My code works and I don't know why.</a>
+        <a class="situation" href="/index.html?prompt=The%20waiter%20said%20enjoy%20your%20meal.%20I%20said%20you%20too.">The waiter said enjoy your meal. I said you too.</a>
+        <a class="situation" href="/index.html?prompt=This%20meeting%20could%20have%20been%20an%20email.">This meeting could have been an email.</a>
+        <a class="situation" href="/index.html?prompt=It%27s%202am%20and%20I%27m%20reading%20about%20submarines.">It's 2am and I'm reading about submarines.</a>
+        </div>
+      </div>
+    </div>
+    <section class="example">
+      <h2>Some of what came back for "<span class="example-prompt">My code works and I don't know why.</span>"</h2>
+      <div class="example-track">
+        <h3>Captioned by AI</h3>
+        <div class="example-ai">
+          <div class="panel example-meme" style="--w:500"><img src="/static/examples/ai/b8tvxd.jpg" width="500" height="500" alt="Drake Hotline Bling meme. Drake rejects &quot;Looking into why the code works&quot; and approves of &quot;Never touching the code again&quot;."></div>
+          <div class="panel example-meme" style="--w:500"><img src="/static/examples/ai/b8tvx3.jpg" width="500" height="756" alt="Two Buttons meme. A sweating man must choose between &quot;Figure out why it works&quot; and &quot;Back away slowly and pray&quot;."></div>
+        </div>
+      </div>
+      <div class="example-track">
+        <h3>From the library</h3>
+        <p class="example-feelings">For feeling surprised and confident</p>
+        <div class="example-library">
+          <div class="panel placeholder">Placeholder for a library meme</div>
+          <div class="panel placeholder">Placeholder for a library meme</div>
+          <div class="panel placeholder">Placeholder for a library meme</div>
+          <div class="panel placeholder">Placeholder for a library meme</div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="site-foot">
+    <p><a href="https://github.com/beast0686/Meme-Wizard">Meme Wizard on GitHub</a></p>
+    <p>What you type is sent to Google Gemini. Captioned memes are hosted on Imgflip, where anyone with the link can see them.</p>
+  </footer>
+  <script type="application/json" id="examples">[{"prompt": "My code works and I don't know why.", "sentiments": ["Surprised", "Confident"], "hero": {"src": "hero/Disaster-Girl.jpg", "width": 500, "height": 375, "alt": "A young girl smiles at the camera while a house burns behind her."}, "aiMemes": [{"src": "ai/b8tvxd.jpg", "width": 500, "height": 500, "alt": "Drake Hotline Bling meme. Drake rejects \"Looking into why the code works\" and approves of \"Never touching the code again\".", "source": "https://i.imgflip.com/b8tvxd.jpg"}, {"src": "ai/b8tvx3.jpg", "width": 500, "height": 756, "alt": "Two Buttons meme. A sweating man must choose between \"Figure out why it works\" and \"Back away slowly and pray\".", "source": "https://i.imgflip.com/b8tvx3.jpg"}]}, {"prompt": "The waiter said enjoy your meal. I said you too.", "sentiments": ["Embarrassed"], "hero": {"src": "hero/Left-Exit-12-Off-Ramp.jpg", "width": 804, "height": 767, "alt": "A car swerves across the road to take a motorway exit under a blank sign."}, "aiMemes": [{"src": "ai/b8twau.jpg", "width": 500, "height": 375, "alt": "Disaster Girl meme. A girl smiles in front of a burning house. Caption: \"Waiter: enjoy your meal! Me, silently burning my entire life down with those two words\".", "source": "https://i.imgflip.com/b8twau.jpg"}, {"src": "ai/b8twbj.jpg", "width": 298, "height": 403, "alt": "Waiting Skeleton meme. A skeleton sits on a park bench. Caption: \"Me, sitting here patiently, because I am now officially married to the waiter\".", "source": "https://i.imgflip.com/b8twbj.jpg"}]}, {"prompt": "This meeting could have been an email.", "sentiments": ["Frustrated", "Bored"], "hero": {"src": "hero/Waiting-Skeleton.jpg", "width": 298, "height": 403, "alt": "A skeleton sits on a park bench, still waiting."}, "aiMemes": [{"src": "ai/b8twet.jpg", "width": 500, "height": 500, "alt": "Drake Hotline Bling meme. Drake rejects \"Scheduling another sync to discuss the previous sync\" and approves of \"A single bullet-point email\".", "source": "https://i.imgflip.com/b8twet.jpg"}, {"src": "ai/b8twdf.jpg", "width": 500, "height": 375, "alt": "Disaster Girl meme. A girl smiles in front of a burning house. Caption: \"Listening to someone talk about metrics for 45 minutes, knowing this could have been a Slack bullet point\".", "source": "https://i.imgflip.com/b8twdf.jpg"}]}, {"prompt": "It's 2am and I'm reading about submarines.", "sentiments": ["Curious", "Surprised", "Bored"], "hero": {"src": "hero/Distracted-Boyfriend.jpg", "width": 1200, "height": 800, "alt": "A man walking with his girlfriend turns to stare at another woman."}, "aiMemes": [{"src": "ai/b8twif.jpg", "width": 500, "height": 375, "alt": "Disaster Girl meme. A girl smiles in front of a burning house. Caption: \"My sleep schedule. Me researching experimental deep-sea submersibles\".", "source": "https://i.imgflip.com/b8twif.jpg"}, {"src": "ai/b8twga.jpg", "width": 482, "height": 361, "alt": "Change My Mind meme. A man sits at a table with a sign: \"I don't need sleep, I need to know how ballast tanks work. Change my mind\".", "source": "https://i.imgflip.com/b8twga.jpg"}]}]</script>
+</body>
+</html>

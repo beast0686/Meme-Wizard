@@ -1,0 +1,7 @@
+/* PROTOTYPE ONLY. Deliberately unlike the design. */
+#proto { position: fixed; right: 8px; bottom: 8px; z-index: 50; max-width: 17rem; padding: 6px 10px; background: #ffe500; color: #000; font: 13px/1.4 system-ui, sans-serif; border-radius: 8px; box-shadow: 0 2px 8px rgb(0 0 0 / .4); }
+#proto summary { cursor: pointer; font-weight: 700; }
+#proto label { display: block; margin-top: 6px; }
+#proto select { max-width: 100%; font: inherit; }
+#proto output { display: block; margin-top: 6px; }
+@media print { #proto { display: none; } }

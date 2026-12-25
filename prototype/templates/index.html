@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Make memes - Meme Wizard</title>
+  <link rel="icon" href="data:,">
+  <link rel="preload" href="/static/fonts/anybody-latin-standard-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/static/style.css">
+  <!-- PROTOTYPE ONLY: the next two lines do not ship -->
+  <link rel="stylesheet" href="/static/prototype/proto.css">
+  <script src="/static/prototype/proto.js"></script>
+  <script type="module" src="/static/workspace.js"></script>
+</head>
+<body class="workspace">
+  <header class="site-head">
+    <a class="wordmark" href="/">Meme Wizard</a>
+  </header>
+  <main data-view="empty">
+    <noscript><p>Meme Wizard needs JavaScript to make memes.</p></noscript>
+    <form class="composer panel" action="/index.html" method="get" data-state="editing">
+      <div class="composer-text">
+        <textarea name="prompt" rows="1" maxlength="300" required placeholder="What's going on?" aria-label="What's going on?" aria-describedby="note" enterkeyhint="go" autocomplete="off"></textarea>
+        <h1 class="caption" tabindex="-1"></h1>
+      </div>
+      <div class="composer-actions">
+        <p class="composer-note" id="note" role="status"></p>
+        <button class="button when-editing" type="button" id="cancel" hidden>Cancel</button>
+        <button class="button button-main when-editing">Make memes</button>
+        <button class="button when-set" type="button" id="edit">Edit</button>
+      </div>
+    </form>
+
+    <div class="in-empty">
+      <p class="situations-head" id="situations">Or start with one of these</p>
+      <div class="situations" role="group" aria-labelledby="situations">
+        <a class="situation" href="/index.html?prompt=My%20code%20works%20and%20I%20don%27t%20know%20why.">My code works and I don't know why.</a>
+        <a class="situation" href="/index.html?prompt=The%20waiter%20said%20enjoy%20your%20meal.%20I%20said%20you%20too.">The waiter said enjoy your meal. I said you too.</a>
+        <a class="situation" href="/index.html?prompt=This%20meeting%20could%20have%20been%20an%20email.">This meeting could have been an email.</a>
+        <a class="situation" href="/index.html?prompt=It%27s%202am%20and%20I%27m%20reading%20about%20submarines.">It's 2am and I'm reading about submarines.</a>
+      </div>
+    </div>
+
+    <div class="in-run">
+      <div class="under-caption">
+        <p id="still-working" hidden>Still working. This can take a minute or two.</p>
+        <div class="stopped" id="stopped" hidden><p></p><button class="button try-again" type="button">Try again</button></div>
+      </div>
+      <div class="stopped stopped-bar" id="stopped-bar" hidden><p></p><button class="button try-again" type="button">Try again</button></div>
+      <div id="results">
+        <section class="track" id="ai" aria-labelledby="ai-title">
+          <div class="track-head"><h2 id="ai-title">Captioned by AI</h2></div>
+          <div class="track-memes"></div>
+          <div class="track-empty" hidden><p></p><button class="button try-again" type="button">Try again</button></div>
+        </section>
+        <section class="track" id="library" aria-labelledby="library-title">
+          <div class="track-head"><h2 id="library-title">From the library</h2><p id="feelings"></p></div>
+          <div class="track-memes"></div>
+          <div class="track-empty" hidden><p></p></div>
+        </section>
+      </div>
+      <button class="button button-main again" type="button" id="again" hidden>Make memes about something else</button>
+    </div>
+  </main>
+  <footer class="site-foot">
+    <p><a href="https://github.com/beast0686/Meme-Wizard">Meme Wizard on GitHub</a></p>
+    <p>What you type is sent to Google Gemini. Captioned memes are hosted on Imgflip, where anyone with the link can see them.</p>
+  </footer>
+
+  <dialog id="lightbox" aria-label="Meme">
+    <button class="button" type="button" id="close">Close</button>
+    <div class="stage" tabindex="-1"></div>
+    <div class="lightbox-actions">
+      <button class="button" type="button" id="previous">Previous</button>
+      <div class="copy-slot"></div>
+      <button class="button" type="button" id="next">Next</button>
+    </div>
+    <div class="vh live-status" role="status"></div>
+    <div class="vh live-alert" role="alert"></div>
+  </dialog>
+  <div class="vh live-status" role="status"></div>
+  <div class="vh live-alert" role="alert"></div>
+</body>
+</html>
