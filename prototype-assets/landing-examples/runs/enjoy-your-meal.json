@@ -1,0 +1,191 @@
+{
+ "prompt": "The waiter said enjoy your meal. I said you too.",
+ "status": 200,
+ "events": [
+  {
+   "t": 2.25,
+   "event": "sentiments",
+   "data": "[\"Embarrassed\"]"
+  },
+  {
+   "t": 5.72,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twa5.jpg"
+  },
+  {
+   "t": 6.82,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twa6.jpg"
+  },
+  {
+   "t": 7.99,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twa7.jpg"
+  },
+  {
+   "t": 9.22,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twab.jpg"
+  },
+  {
+   "t": 10.75,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twad.jpg"
+  },
+  {
+   "t": 12.01,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twah.jpg"
+  },
+  {
+   "t": 12.9,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twaj.jpg"
+  },
+  {
+   "t": 13.82,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twal.jpg"
+  },
+  {
+   "t": 14.74,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twam.jpg"
+  },
+  {
+   "t": 15.53,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twao.jpg"
+  },
+  {
+   "t": 16.31,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twap.jpg"
+  },
+  {
+   "t": 17.61,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twas.jpg"
+  },
+  {
+   "t": 18.3,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twau.jpg"
+  },
+  {
+   "t": 19.09,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twav.jpg"
+  },
+  {
+   "t": 19.83,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twaw.jpg"
+  },
+  {
+   "t": 21.61,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twaz.jpg"
+  },
+  {
+   "t": 23.04,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twb1.jpg"
+  },
+  {
+   "t": 24.45,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twb6.jpg"
+  },
+  {
+   "t": 25.84,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twb8.jpg"
+  },
+  {
+   "t": 27.37,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twba.jpg"
+  },
+  {
+   "t": 28.16,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbb.jpg"
+  },
+  {
+   "t": 29.08,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbd.jpg"
+  },
+  {
+   "t": 29.93,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbg.jpg"
+  },
+  {
+   "t": 31.13,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbh.jpg"
+  },
+  {
+   "t": 31.95,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbj.jpg"
+  },
+  {
+   "t": 33.08,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbl.jpg"
+  },
+  {
+   "t": 34.1,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbn.jpg"
+  },
+  {
+   "t": 35.13,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbo.jpg"
+  },
+  {
+   "t": 36.25,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbq.jpg"
+  },
+  {
+   "t": 37.38,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbu.jpg"
+  },
+  {
+   "t": 38.71,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbv.jpg"
+  },
+  {
+   "t": 39.82,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twby.jpg"
+  },
+  {
+   "t": 40.86,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twbz.jpg"
+  },
+  {
+   "t": 41.93,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twc4.jpg"
+  },
+  {
+   "t": 42.94,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twc5.jpg"
+  },
+  {
+   "t": 42.94,
+   "event": "complete",
+   "data": "done"
+  }
+ ]
+}

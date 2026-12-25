@@ -1,0 +1,191 @@
+{
+ "prompt": "It's 2am and I'm reading about submarines.",
+ "status": 200,
+ "events": [
+  {
+   "t": 0.65,
+   "event": "sentiments",
+   "data": "[\"Curious\", \"Surprised\", \"Bored\"]"
+  },
+  {
+   "t": 3.16,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twg7.jpg"
+  },
+  {
+   "t": 4.08,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twg8.jpg"
+  },
+  {
+   "t": 4.99,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twga.jpg"
+  },
+  {
+   "t": 5.96,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twge.jpg"
+  },
+  {
+   "t": 6.84,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgf.jpg"
+  },
+  {
+   "t": 7.77,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgh.jpg"
+  },
+  {
+   "t": 8.59,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgl.jpg"
+  },
+  {
+   "t": 9.37,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgm.jpg"
+  },
+  {
+   "t": 10.23,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgp.jpg"
+  },
+  {
+   "t": 11.09,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgq.jpg"
+  },
+  {
+   "t": 12.09,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgt.jpg"
+  },
+  {
+   "t": 13.16,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgu.jpg"
+  },
+  {
+   "t": 14.19,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgw.jpg"
+  },
+  {
+   "t": 15.36,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgy.jpg"
+  },
+  {
+   "t": 16.48,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twgz.jpg"
+  },
+  {
+   "t": 17.32,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twh0.jpg"
+  },
+  {
+   "t": 18.26,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twh2.jpg"
+  },
+  {
+   "t": 19.51,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twh6.jpg"
+  },
+  {
+   "t": 20.88,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twh9.jpg"
+  },
+  {
+   "t": 21.84,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twha.jpg"
+  },
+  {
+   "t": 23.95,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhe.jpg"
+  },
+  {
+   "t": 25.82,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhi.jpg"
+  },
+  {
+   "t": 27.61,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhm.jpg"
+  },
+  {
+   "t": 29.34,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhr.jpg"
+  },
+  {
+   "t": 31.12,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhs.jpg"
+  },
+  {
+   "t": 32.12,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twht.jpg"
+  },
+  {
+   "t": 33.37,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhv.jpg"
+  },
+  {
+   "t": 34.5,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhw.jpg"
+  },
+  {
+   "t": 35.52,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twhx.jpg"
+  },
+  {
+   "t": 36.55,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twi1.jpg"
+  },
+  {
+   "t": 37.47,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twi3.jpg"
+  },
+  {
+   "t": 38.31,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twi6.jpg"
+  },
+  {
+   "t": 39.12,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twi9.jpg"
+  },
+  {
+   "t": 39.87,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twic.jpg"
+  },
+  {
+   "t": 40.64,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8twif.jpg"
+  },
+  {
+   "t": 40.64,
+   "event": "complete",
+   "data": "done"
+  }
+ ]
+}

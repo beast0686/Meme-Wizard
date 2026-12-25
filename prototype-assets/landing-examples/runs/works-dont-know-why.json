@@ -1,0 +1,191 @@
+{
+ "prompt": "My code works and I don't know why.",
+ "status": 200,
+ "events": [
+  {
+   "t": 59.6,
+   "event": "sentiments",
+   "data": "[\"Surprised\", \"Confused (Note: \\\"Confused\\\" is not in the list\", \"so I will output only the closest valid ones from the list).\\n\\nSurprised\", \"Confident\"]"
+  },
+  {
+   "t": 63.58,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvu8.jpg"
+  },
+  {
+   "t": 64.63,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvua.jpg"
+  },
+  {
+   "t": 65.79,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvub.jpg"
+  },
+  {
+   "t": 66.87,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvuc.jpg"
+  },
+  {
+   "t": 67.99,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvue.jpg"
+  },
+  {
+   "t": 121.26,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvw3.jpg"
+  },
+  {
+   "t": 122.12,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvw4.jpg"
+  },
+  {
+   "t": 123.15,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvw5.jpg"
+  },
+  {
+   "t": 123.99,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvw6.jpg"
+  },
+  {
+   "t": 125.08,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwa.jpg"
+  },
+  {
+   "t": 125.92,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwb.jpg"
+  },
+  {
+   "t": 126.72,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwc.jpg"
+  },
+  {
+   "t": 127.54,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwd.jpg"
+  },
+  {
+   "t": 128.37,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwe.jpg"
+  },
+  {
+   "t": 129.42,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwg.jpg"
+  },
+  {
+   "t": 130.36,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwj.jpg"
+  },
+  {
+   "t": 131.31,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwk.jpg"
+  },
+  {
+   "t": 132.23,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwn.jpg"
+  },
+  {
+   "t": 133.2,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwo.jpg"
+  },
+  {
+   "t": 134.05,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwq.jpg"
+  },
+  {
+   "t": 135.54,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwr.jpg"
+  },
+  {
+   "t": 137.15,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvwu.jpg"
+  },
+  {
+   "t": 138.67,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvww.jpg"
+  },
+  {
+   "t": 140.07,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvx0.jpg"
+  },
+  {
+   "t": 141.61,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvx3.jpg"
+  },
+  {
+   "t": 142.71,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvx4.jpg"
+  },
+  {
+   "t": 144.2,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvx7.jpg"
+  },
+  {
+   "t": 145.36,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvx8.jpg"
+  },
+  {
+   "t": 146.29,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvx9.jpg"
+  },
+  {
+   "t": 147.22,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvxb.jpg"
+  },
+  {
+   "t": 148.24,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvxd.jpg"
+  },
+  {
+   "t": 149.33,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvxe.jpg"
+  },
+  {
+   "t": 150.36,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvxg.jpg"
+  },
+  {
+   "t": 151.37,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvxj.jpg"
+  },
+  {
+   "t": 152.4,
+   "event": "ai_meme",
+   "data": "https://i.imgflip.com/b8tvxk.jpg"
+  },
+  {
+   "t": 152.4,
+   "event": "complete",
+   "data": "done"
+  }
+ ]
+}

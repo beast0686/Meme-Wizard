@@ -1,0 +1,194 @@
+[
+  {
+    "id": "works-dont-know-why",
+    "prompt": "My code works and I don't know why.",
+    "sentiments": [
+      "Surprised",
+      "Confident"
+    ],
+    "hero": {
+      "src": "hero/Disaster-Girl.jpg",
+      "width": 500,
+      "height": 375,
+      "alt": "A young girl smiles at the camera while a house burns behind her."
+    },
+    "aiMemes": [
+      {
+        "src": "ai/b8tvxd.jpg",
+        "width": 500,
+        "height": 500,
+        "alt": "Drake Hotline Bling meme. Drake rejects \"Looking into why the code works\" and approves of \"Never touching the code again\".",
+        "source": "https://i.imgflip.com/b8tvxd.jpg"
+      },
+      {
+        "src": "ai/b8tvx3.jpg",
+        "width": 500,
+        "height": 756,
+        "alt": "Two Buttons meme. A sweating man must choose between \"Figure out why it works\" and \"Back away slowly and pray\".",
+        "source": "https://i.imgflip.com/b8tvx3.jpg"
+      }
+    ],
+    "libraryMemes": [
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      }
+    ]
+  },
+  {
+    "id": "enjoy-your-meal",
+    "prompt": "The waiter said enjoy your meal. I said you too.",
+    "sentiments": [
+      "Embarrassed"
+    ],
+    "hero": {
+      "src": "hero/Left-Exit-12-Off-Ramp.jpg",
+      "width": 804,
+      "height": 767,
+      "alt": "A car swerves across the road to take a motorway exit under a blank sign."
+    },
+    "aiMemes": [
+      {
+        "src": "ai/b8twau.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Disaster Girl meme. A girl smiles in front of a burning house. Caption: \"Waiter: enjoy your meal! Me, silently burning my entire life down with those two words\".",
+        "source": "https://i.imgflip.com/b8twau.jpg"
+      },
+      {
+        "src": "ai/b8twbj.jpg",
+        "width": 298,
+        "height": 403,
+        "alt": "Waiting Skeleton meme. A skeleton sits on a park bench. Caption: \"Me, sitting here patiently, because I am now officially married to the waiter\".",
+        "source": "https://i.imgflip.com/b8twbj.jpg"
+      }
+    ],
+    "libraryMemes": [
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      }
+    ]
+  },
+  {
+    "id": "could-have-been-an-email",
+    "prompt": "This meeting could have been an email.",
+    "sentiments": [
+      "Frustrated",
+      "Bored"
+    ],
+    "hero": {
+      "src": "hero/Waiting-Skeleton.jpg",
+      "width": 298,
+      "height": 403,
+      "alt": "A skeleton sits on a park bench, still waiting."
+    },
+    "aiMemes": [
+      {
+        "src": "ai/b8twet.jpg",
+        "width": 500,
+        "height": 500,
+        "alt": "Drake Hotline Bling meme. Drake rejects \"Scheduling another sync to discuss the previous sync\" and approves of \"A single bullet-point email\".",
+        "source": "https://i.imgflip.com/b8twet.jpg"
+      },
+      {
+        "src": "ai/b8twdf.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Disaster Girl meme. A girl smiles in front of a burning house. Caption: \"Listening to someone talk about metrics for 45 minutes, knowing this could have been a Slack bullet point\".",
+        "source": "https://i.imgflip.com/b8twdf.jpg"
+      }
+    ],
+    "libraryMemes": [
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      }
+    ]
+  },
+  {
+    "id": "reading-about-submarines",
+    "prompt": "It's 2am and I'm reading about submarines.",
+    "sentiments": [
+      "Curious",
+      "Surprised",
+      "Bored"
+    ],
+    "hero": {
+      "src": "hero/Distracted-Boyfriend.jpg",
+      "width": 1200,
+      "height": 800,
+      "alt": "A man walking with his girlfriend turns to stare at another woman."
+    },
+    "aiMemes": [
+      {
+        "src": "ai/b8twif.jpg",
+        "width": 500,
+        "height": 375,
+        "alt": "Disaster Girl meme. A girl smiles in front of a burning house. Caption: \"My sleep schedule. Me researching experimental deep-sea submersibles\".",
+        "source": "https://i.imgflip.com/b8twif.jpg"
+      },
+      {
+        "src": "ai/b8twga.jpg",
+        "width": 482,
+        "height": 361,
+        "alt": "Change My Mind meme. A man sits at a table with a sign: \"I don't need sleep, I need to know how ballast tanks work. Change my mind\".",
+        "source": "https://i.imgflip.com/b8twga.jpg"
+      }
+    ],
+    "libraryMemes": [
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      },
+      {
+        "placeholder": true,
+        "alt": "Placeholder for a library meme"
+      }
+    ]
+  }
+]
